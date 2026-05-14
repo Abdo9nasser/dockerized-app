@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  first-app:
+    container_name: first-app
+    build: .
+    ports:
+      - target: 3000
+        published: 3000
